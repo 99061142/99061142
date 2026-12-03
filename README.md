@@ -6,7 +6,7 @@
 
 - 🌱 I'm currently studying **Software Development**, focusing on **front-end** and **back-end** development.
 - 🔭 In my free time, I'm developing an interactive **checkers** game using **React** and **TypeScript**.
-- 👨‍💻 Explore my work on my portfolio: [https://xanderbriem.com/](https://xanderbriem.com/)
+- 👨‍💻 Explore my work on my portfolio: [https://xanderbriem.com](https://xanderbriem.com)
 - 📫 You can reach me at: [xanderbwerk@gmail.com](mailto:xanderbwerk@gmail.com)
 
 ## Connect with me:
