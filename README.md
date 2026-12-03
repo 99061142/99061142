@@ -4,8 +4,8 @@
 
 </div>
 
-- 🌱 I'm currently studying **Software Development**, focusing on **front-end** and **back-end** development.
-- 🔭 In my free time, I'm developing an interactive **checkers** game using **React** and **TypeScript**.
+- 🌱 I'm currently studying **Software Development**.
+- 🔭 Interested in simulation & visualization Software.
 - 👨‍💻 Explore my work on my portfolio: [https://xanderbriem.com](https://xanderbriem.com)
 - 📫 You can reach me at: [xanderbwerk@gmail.com](mailto:xanderbwerk@gmail.com)
 
