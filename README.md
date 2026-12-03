@@ -4,7 +4,7 @@
 
 </div>
 
-- 🌱 I'm currently studying **Software Development**.
+- 🌱 Software Development student.
 - 🔭 Interested in simulation & visualization Software.
 - 👨‍💻 Explore my work on my portfolio: [https://xanderbriem.com](https://xanderbriem.com)
 - 📫 You can reach me at: [xanderbwerk@gmail.com](mailto:xanderbwerk@gmail.com)
